@@ -1,0 +1,23 @@
+[project]
+name = "control-of-jump-markov-systems"
+version = "0.1.0"
+description = "This repo contains a package for control of Jump Markov Linear Systems and an example application to a networked control setting."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "control>=0.10.2",
+    "cvxpy>=1.8.0",
+    "matplotlib>=3.10.8",
+    "numpy>=2.3.5",
+    "scipy>=1.18.0",
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["JumpMarkovSystem"]
+
+[tool.setuptools.package-dir]
+"" = "src"
